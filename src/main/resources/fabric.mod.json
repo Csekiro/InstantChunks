@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "instant_chunks",
+  "version": "${version}",
+  "name": "InstantChunks",
+  "description": "Chunk Copy Paste Mod",
+  "authors": ["Csekiro"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/instant_chunks/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "org.Csekiro.instant_chunks.ChunkCopierMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
